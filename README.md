@@ -23,3 +23,8 @@
 
 ## פרטיות
 אין שרת ביניים, אין איסוף נתונים ואין מעקב.
+
+## גרסת Tampermonkey
+אפשר גם בלי התקנת תוסף: עם Tampermonkey מותקן, לוחצים על הקישור ומאשרים התקנה:
+https://github.com/TUUHR/gemini-explain/raw/main/gemini-explain.user.js
+ההגדרות (סוג מסביר, אורך, מפתח) נפתחות מתפריט Tampermonkey ← "✦ הגדרות הסבר".
