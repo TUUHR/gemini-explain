@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><title>הסבר ✦ Gemini — הגדרות</title>
+<style>
+body{font-family:"Google Sans",Roboto,"Segoe UI",Arial,sans-serif;width:380px;margin:0;padding:16px;color:#1f1f1f;font-size:14px;line-height:1.55;background:#fff}
+h1{font-size:17px;margin:0 0 4px;display:flex;align-items:center;gap:6px}
+.star{background:linear-gradient(135deg,#4285f4,#9b72cb,#d96570);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:20px}
+p{margin:0 0 10px;color:#5f6368}
+label.t{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;box-sizing:border-box;border:1px solid #c4c7c5;border-radius:10px;padding:7px 10px;font-size:14px;font-family:inherit;background:#fff;color:#1f1f1f}
+textarea{min-height:84px;resize:vertical}
+.cards{display:flex;flex-direction:column;gap:6px}
+.card{display:flex;gap:10px;align-items:flex-start;border:1px solid #dadce0;border-radius:12px;padding:8px 10px;cursor:pointer}
+.card:hover{background:#f6f8fc}
+.card input{width:auto;margin-top:4px;accent-color:#1a73e8}
+.card b{display:block;font-size:14px}
+.card span{color:#5f6368;font-size:12.5px}
+.card:has(input:checked){border-color:#a8c7fa;background:#eef3fd}
+#customBox{display:none;margin-top:6px}
+small{color:#5f6368}
+button{margin-top:16px;width:100%;border:1px solid #bcd0f5;border-radius:999px;padding:8px;background:#eef3fd;color:#1f3760;font-size:14px;font-weight:500;cursor:pointer;font-family:inherit}
+button:hover{background:#e1eafc}
+#msg{margin-top:8px;min-height:20px;font-weight:600;color:#146c2e;text-align:center}
+</style></head><body>
+<h1><span class="star">✦</span> הסבר בכל אתר</h1>
+<p>מסמנים קטע בכל אתר, לוחצים "הסבר לי" (או Alt+Shift+E), ו-Gemini מסביר.</p>
+
+<label class="t">איזה מסביר?</label>
+<div class="cards" id="cards"></div>
+<div id="customBox">
+  <textarea id="custom" placeholder="לדוגמה: הסבר כמו רב שמסביר לבחור ישיבה, עם מקור אם יש, ובלשון של לימוד."></textarea>
+  <small>זו ההנחיה שתישלח ל-Gemini בכל הסבר. העברית, שאלות ההמשך והאורך מתווספים לבד.</small>
+</div>
+
+<label class="t" for="style">אורך ההסבר</label>
+<select id="style"><option value="short">קצר</option><option value="normal">רגיל</option><option value="long">מפורט</option></select>
+
+<label class="t" for="key">מפתח Gemini</label>
+<input id="key" type="password" placeholder="מפתח מ-aistudio.google.com" autocomplete="off">
+<small id="keyNote"></small>
+
+<button id="save">שמור</button>
+<div id="msg"></div>
+<script src="options.js"></script>
+</body></html>

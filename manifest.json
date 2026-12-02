@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "הסבר ✦ Gemini",
+  "version": "1.3",
+  "description": "מסמנים קטע בכל אתר ו-Gemini מסביר אותו בעברית פשוטה.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }],
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_title": "הסבר ✦ Gemini — הגדרות", "default_popup": "options.html",
+    "default_icon": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png" } },
+  "options_page": "options.html"
+}
